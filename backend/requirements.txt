@@ -1,0 +1,12 @@
+openai
+langchain
+chromadb
+PyPDF2
+unstructured
+requests
+python-dotenv
+reportlab
+fastapi
+uvicorn
+markdown
+weasyprint
